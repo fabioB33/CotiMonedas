@@ -1,0 +1,17 @@
+{
+  "name": "monedas",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "build": "npx @tailwindcss/cli -i css/src.css -o css/style.css --minify",
+    "dev": "npx @tailwindcss/cli -i css/src.css -o css/style.css --watch"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "devDependencies": {
+    "@tailwindcss/cli": "^4.2.1",
+    "tailwindcss": "^4.2.1"
+  }
+}

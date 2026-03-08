@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cotizaciones y Conversor ARS / PYG / USD | Dólar Blue, Cripto y Guaraníes</title>
+    <meta name="description" content="Conversor de pesos argentinos a guaraníes y dólares. Cotización dólar blue, dólar cripto (USDT) en tiempo real. Guía para compras en la frontera Argentina-Paraguay.">
+    <meta name="keywords" content="cotización dólar blue, cambio pesos a guaraníes, dólar cripto hoy, comprar USDT Argentina, compras en Paraguay, enviar plata a Paraguay, brecha cambiaria">
+    <link rel="canonical" href="https://cambionea.com/">
+    <!-- Open Graph -->
+    <meta property="og:title" content="CambioNEA — Cotizaciones ARS / PYG / USD en tiempo real">
+    <meta property="og:description" content="Conversor de pesos a guaraníes y dólares. Dólar blue, dólar cripto y top 100 criptomonedas. Guía para compras en la frontera Argentina-Paraguay.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://cambionea.com/">
+    <meta property="og:locale" content="es_AR">
+    <meta property="og:site_name" content="CambioNEA">
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="CambioNEA — Cotizaciones ARS / PYG / USD">
+    <meta name="twitter:description" content="Conversor de divisas, dólar blue, dólar cripto y criptomonedas en tiempo real para la frontera Argentina-Paraguay.">
+    <!-- Favicon -->
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="bg-gray-50 text-gray-800 antialiased">
+
+    <!-- HEADER -->
+    <header class="bg-white border-b border-gray-200 sticky top-0 z-40">
+        <div class="max-w-5xl mx-auto px-4 py-3 flex items-center justify-between">
+            <a href="index.html" class="text-lg md:text-xl font-bold text-gray-800">💱 CambioNEA</a>
+            <nav class="hidden md:flex gap-6 text-sm text-gray-600">
+                <a href="#criptomonedas" class="hover:text-brand-600 transition">Cripto</a>
+                <a href="#conversor" class="hover:text-brand-600 transition">Conversor</a>
+                <a href="#dolar-cripto" class="hover:text-brand-600 transition">Dólar Cripto</a>
+                <a href="#articulos" class="hover:text-brand-600 transition">Guías</a>
+            </nav>
+            <button id="menu-toggle" class="md:hidden p-2 text-gray-600" aria-label="Abrir menú">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>
+            </button>
+        </div>
+        <div id="mobile-nav" class="md:hidden hidden border-t border-gray-100 bg-white">
+            <div class="flex flex-col px-4 py-3 gap-3 text-sm text-gray-600">
+                <a href="#criptomonedas" class="hover:text-brand-600">Cripto</a>
+                <a href="#conversor" class="hover:text-brand-600">Conversor</a>
+                <a href="#dolar-cripto" class="hover:text-brand-600">Dólar Cripto</a>
+                <a href="#articulos" class="hover:text-brand-600">Guías</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- HERO -->
+    <section class="hero-animated bg-gradient-to-br from-brand-700 via-brand-600 to-brand-800 text-white py-10 md:py-14">
+        <div class="max-w-5xl mx-auto px-4 text-center">
+            <h2 class="text-2xl md:text-4xl font-bold leading-tight">Cotizaciones y Conversor<br class="hidden md:block"> ARS / PYG / USD</h2>
+            <p class="mt-3 text-brand-100 text-sm md:text-base max-w-2xl mx-auto">Todas las cotizaciones que necesitás para operar en la frontera. Dólar blue, dólar cripto y guaraníes en tiempo real.</p>
+        </div>
+    </section>
+
+    <main class="max-w-5xl mx-auto px-4 py-8 space-y-10">
+
+        <!-- CRIPTOMONEDAS PRINCIPALES -->
+        <section id="criptomonedas" class="animate-on-scroll">
+            <h3 class="text-xl font-bold text-gray-800 mb-1">Criptomonedas Principales</h3>
+            <p class="text-sm text-gray-500 mb-4">Top 100 criptomonedas por capitalización de mercado en tiempo real.</p>
+            <div id="crypto-grid" class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 gap-3">
+                <div class="skeleton bg-white rounded-xl border border-gray-200 p-4"><div class="h-4 bg-gray-200 rounded w-3/4 mb-3"></div><div class="h-6 bg-gray-200 rounded w-1/2 mb-2"></div><div class="h-4 bg-gray-200 rounded w-1/3"></div></div>
+                <div class="skeleton bg-white rounded-xl border border-gray-200 p-4"><div class="h-4 bg-gray-200 rounded w-3/4 mb-3"></div><div class="h-6 bg-gray-200 rounded w-1/2 mb-2"></div><div class="h-4 bg-gray-200 rounded w-1/3"></div></div>
+                <div class="skeleton bg-white rounded-xl border border-gray-200 p-4"><div class="h-4 bg-gray-200 rounded w-3/4 mb-3"></div><div class="h-6 bg-gray-200 rounded w-1/2 mb-2"></div><div class="h-4 bg-gray-200 rounded w-1/3"></div></div>
+                <div class="skeleton bg-white rounded-xl border border-gray-200 p-4"><div class="h-4 bg-gray-200 rounded w-3/4 mb-3"></div><div class="h-6 bg-gray-200 rounded w-1/2 mb-2"></div><div class="h-4 bg-gray-200 rounded w-1/3"></div></div>
+                <div class="skeleton bg-white rounded-xl border border-gray-200 p-4 hidden sm:block"><div class="h-4 bg-gray-200 rounded w-3/4 mb-3"></div><div class="h-6 bg-gray-200 rounded w-1/2 mb-2"></div><div class="h-4 bg-gray-200 rounded w-1/3"></div></div>
+                <div class="skeleton bg-white rounded-xl border border-gray-200 p-4 hidden sm:block"><div class="h-4 bg-gray-200 rounded w-3/4 mb-3"></div><div class="h-6 bg-gray-200 rounded w-1/2 mb-2"></div><div class="h-4 bg-gray-200 rounded w-1/3"></div></div>
+                <div class="skeleton bg-white rounded-xl border border-gray-200 p-4 hidden md:block"><div class="h-4 bg-gray-200 rounded w-3/4 mb-3"></div><div class="h-6 bg-gray-200 rounded w-1/2 mb-2"></div><div class="h-4 bg-gray-200 rounded w-1/3"></div></div>
+                <div class="skeleton bg-white rounded-xl border border-gray-200 p-4 hidden md:block"><div class="h-4 bg-gray-200 rounded w-3/4 mb-3"></div><div class="h-6 bg-gray-200 rounded w-1/2 mb-2"></div><div class="h-4 bg-gray-200 rounded w-1/3"></div></div>
+            </div>
+            <div class="text-center mt-5 space-y-2">
+                <button id="btn-ver-mas-crypto" class="btn-load-more bg-brand-600 text-white px-6 py-2.5 rounded-lg font-semibold text-sm hover:bg-brand-700" style="display:none;">
+                    Ver más criptomonedas
+                </button>
+                <p id="crypto-counter" class="text-xs text-gray-400"></p>
+            </div>
+        </section>
+
+        <!-- CONVERSOR -->
+        <section id="conversor" class="animate-on-scroll">
+            <h3 class="text-xl font-bold text-gray-800 mb-1">Conversor de Divisas</h3>
+            <p class="text-sm text-gray-500 mb-4">Convertí entre pesos argentinos, dólares y guaraníes al tipo de cambio paralelo.</p>
+            <div class="bg-white rounded-xl shadow-sm border border-gray-200 p-5">
+                <div class="flex flex-wrap gap-3 mb-5 text-xs">
+                    <span class="bg-gray-100 text-gray-600 px-3 py-1.5 rounded-full" id="tasa-usd">USD/ARS: cargando...</span>
+                    <span class="bg-gray-100 text-gray-600 px-3 py-1.5 rounded-full" id="tasa-pyg">PYG/ARS: cargando...</span>
+                </div>
+                <div class="flex flex-col sm:flex-row gap-3 mb-5">
+                    <div class="flex-1">
+                        <label for="conv-monto" class="block text-xs font-medium text-gray-500 mb-1">Monto</label>
+                        <input type="number" id="conv-monto" value="1000" min="0" step="any"
+                            class="w-full border border-gray-300 rounded-lg px-4 py-2.5 text-lg focus:outline-none focus:ring-2 focus:ring-brand-500 focus:border-transparent">
+                    </div>
+                    <div class="w-full sm:w-40">
+                        <label for="conv-moneda" class="block text-xs font-medium text-gray-500 mb-1">Moneda</label>
+                        <select id="conv-moneda"
+                            class="w-full border border-gray-300 rounded-lg px-4 py-2.5 text-lg bg-white focus:outline-none focus:ring-2 focus:ring-brand-500">
+                            <option value="ARS">🇦🇷 ARS</option>
+                            <option value="USD">🇺🇸 USD</option>
+                            <option value="PYG">🇵🇾 PYG</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                    <div class="bg-gray-50 rounded-lg p-4 border border-gray-100">
+                        <p class="text-xs text-gray-500 mb-1" id="conv-label-1">—</p>
+                        <p class="text-2xl font-bold text-gray-800 tabular-nums" id="conv-valor-1">—</p>
+                    </div>
+                    <div class="bg-gray-50 rounded-lg p-4 border border-gray-100">
+                        <p class="text-xs text-gray-500 mb-1" id="conv-label-2">—</p>
+                        <p class="text-2xl font-bold text-gray-800 tabular-nums" id="conv-valor-2">—</p>
+                    </div>
+                </div>
+                <p class="text-xs text-gray-400 mt-3">Tipo de cambio: dólar blue (paralelo). Actualizado en cada carga.</p>
+            </div>
+        </section>
+
+        <!-- DÓLAR CRIPTO -->
+        <section id="dolar-cripto" class="animate-on-scroll">
+            <h3 class="text-xl font-bold text-gray-800 mb-1">Dólar Cripto (USDT)</h3>
+            <p class="text-sm text-gray-500 mb-4">Compará el precio del dólar digital en las principales billeteras de Argentina.</p>
+            <div class="bg-white rounded-xl shadow-sm border border-gray-200 overflow-hidden">
+                <table class="w-full text-sm">
+                    <thead>
+                        <tr class="bg-gray-50 border-b border-gray-200">
+                            <th class="text-left px-4 py-3 font-semibold text-gray-600">Aplicación</th>
+                            <th class="text-right px-4 py-3 font-semibold text-gray-600">Compra</th>
+                            <th class="text-right px-4 py-3 font-semibold text-gray-600">Venta</th>
+                        </tr>
+                    </thead>
+                    <tbody id="tabla-body">
+                        <tr class="skeleton"><td colspan="3" class="px-4 py-4"><div class="h-4 bg-gray-200 rounded w-full"></div></td></tr>
+                        <tr class="skeleton"><td colspan="3" class="px-4 py-4"><div class="h-4 bg-gray-200 rounded w-full"></div></td></tr>
+                        <tr class="skeleton"><td colspan="3" class="px-4 py-4"><div class="h-4 bg-gray-200 rounded w-full"></div></td></tr>
+                        <tr class="skeleton"><td colspan="3" class="px-4 py-4"><div class="h-4 bg-gray-200 rounded w-full"></div></td></tr>
+                        <tr class="skeleton"><td colspan="3" class="px-4 py-4"><div class="h-4 bg-gray-200 rounded w-full"></div></td></tr>
+                        <tr class="skeleton"><td colspan="3" class="px-4 py-4"><div class="h-4 bg-gray-200 rounded w-full"></div></td></tr>
+                    </tbody>
+                </table>
+            </div>
+            <p id="ultima-actualizacion" class="text-xs text-gray-400 text-center mt-3 hidden"></p>
+            <p class="text-xs text-gray-400 mt-3 leading-relaxed">
+                Los precios son informativos e incluyen las comisiones de operación de cada plataforma.
+                El costo final puede variar levemente según las comisiones de red (gas fees) si decides retirar los fondos a otra billetera.
+            </p>
+        </section>
+
+        <!-- ARTÍCULOS SEO (ACORDEÓN) -->
+        <section id="articulos" class="animate-on-scroll">
+            <h3 class="text-xl font-bold text-gray-800 mb-1">Guías y Artículos</h3>
+            <p class="text-sm text-gray-500 mb-4">Todo lo que necesitás saber sobre cambio de divisas, compras en la frontera y dólar cripto.</p>
+
+            <div class="space-y-3">
+
+                <!-- Artículo 1 -->
+                <div class="bg-white rounded-xl border border-gray-200 shadow-sm overflow-hidden">
+                    <button onclick="toggleAccordion(this)" class="w-full flex items-center justify-between px-5 py-4 text-left hover:bg-gray-50 transition">
+                        <span class="font-semibold text-gray-800 text-sm md:text-base pr-4">Guía definitiva para compras en la frontera: ¿Conviene pesos, dólares o guaraníes?</span>
+                        <svg class="accordion-chevron w-5 h-5 text-gray-400 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+                    </button>
+                    <div class="accordion-content">
+                        <article class="px-5 pb-5 text-sm text-gray-700 leading-relaxed space-y-4">
+                            <p>Si vivís en el NEA argentino —Chaco, Corrientes, Formosa o Misiones— sabés que cruzar a Paraguay puede ser un gran negocio. Desde electrónica y neumáticos hasta productos de limpieza y alimentos, los precios en ciudades como Encarnación, Ciudad del Este o Alberdi suelen ser considerablemente más bajos. Pero la gran pregunta siempre es la misma: <strong>¿con qué moneda me conviene pagar?</strong></p>
+                            <h4 class="font-semibold text-gray-800">Pesos argentinos: la opción más cómoda, no siempre la más barata</h4>
+                            <p>Muchos comercios paraguayos aceptan pesos argentinos, especialmente en zonas fronterizas como Clorinda-Asunción o Posadas-Encarnación. Sin embargo, el tipo de cambio que te aplican suele estar por debajo del valor real del peso, lo que significa que terminás pagando un sobreprecio implícito. Es cómodo, sí, pero si el monto de compra es alto, esa diferencia se nota.</p>
+                            <h4 class="font-semibold text-gray-800">Dólares: estabilidad, pero con brecha</h4>
+                            <p>Pagar en dólares billetes es una buena opción si ya los tenés ahorrados. En Paraguay el dólar es ampliamente aceptado y su cotización es más estable. El problema es conseguirlos: si comprás dólares blue en Argentina, el costo de adquisición ya incluye la brecha cambiaria. Y si los comprás al oficial (con el recargo del 30% de impuesto PAIS más percepciones), el precio final del dólar "tarjeta" puede superar al blue.</p>
+                            <h4 class="font-semibold text-gray-800">Guaraníes: el mejor precio, con un paso extra</h4>
+                            <p>Si querés obtener el precio más bajo posible, lo ideal es llevar guaraníes. Podés cambiar en casas de cambio del lado argentino (en Clorinda o Posadas hay varias habilitadas) o directamente en las calles comerciales del lado paraguayo. La ventaja es que pagás al precio local sin ningún sobrecargo por conversión. La desventaja es que tenés que hacer el cambio previamente y manejar efectivo en otra moneda.</p>
+                            <h4 class="font-semibold text-gray-800">La jugada cripto: comprar USDT y vender en Paraguay</h4>
+                            <p>Una estrategia cada vez más popular es comprar USDT (dólar cripto) en una billetera argentina como Lemon o Belo, y luego venderlos en Paraguay a cambio de guaraníes a través de plataformas P2P o exchanges locales. De esta forma, evitás el costo del dólar blue y operás a un tipo de cambio digital que suele ser más competitivo.</p>
+                            <h4 class="font-semibold text-gray-800">Consejos prácticos para el cruce</h4>
+                            <p>Antes de cruzar, consultá la <strong>franquicia aduanera vigente</strong> (actualmente 300 USD para mayores de 16 años en paso terrestre). Si superás ese monto, deberás declarar y pagar impuestos. Compará siempre el precio final en las tres monedas usando nuestro conversor de arriba. Y si es tu primera vez, llevá efectivo en varias denominaciones: pesos para los gastos chicos, y dólares o guaraníes para las compras grandes.</p>
+                            <p>En definitiva, no hay una única respuesta correcta. La moneda que más te convenga depende de cuánto vas a gastar, cómo conseguís los billetes y en qué zona de la frontera operás. Lo importante es informarte antes de cruzar.</p>
+                        </article>
+                    </div>
+                </div>
+
+                <!-- Artículo 2 -->
+                <div class="bg-white rounded-xl border border-gray-200 shadow-sm overflow-hidden">
+                    <button onclick="toggleAccordion(this)" class="w-full flex items-center justify-between px-5 py-4 text-left hover:bg-gray-50 transition">
+                        <span class="font-semibold text-gray-800 text-sm md:text-base pr-4">Cómo enviar dinero de Argentina a Paraguay con la menor comisión</span>
+                        <svg class="accordion-chevron w-5 h-5 text-gray-400 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+                    </button>
+                    <div class="accordion-content">
+                        <article class="px-5 pb-5 text-sm text-gray-700 leading-relaxed space-y-4">
+                            <p>Enviar dinero desde Argentina a Paraguay es una necesidad frecuente para miles de familias en la región del NEA. Ya sea para ayudar a un familiar, pagar un servicio o hacer una compra a distancia, las opciones disponibles varían mucho en costo, velocidad y conveniencia. Veamos las principales alternativas.</p>
+                            <h4 class="font-semibold text-gray-800">1. Western Union y agencias tradicionales</h4>
+                            <p>Western Union es probablemente la opción más conocida. Tiene presencia en ambos países y permite enviar dinero que se retira en efectivo en minutos. Sin embargo, las comisiones pueden ser altas, especialmente para montos pequeños. Además, el tipo de cambio que aplican suele ser desfavorable comparado con el mercado paralelo. Para un envío de 50.000 pesos, las comisiones pueden representar entre el 5% y el 8% del total. Otras agencias como MoneyGram o RIA funcionan de manera similar.</p>
+                            <h4 class="font-semibold text-gray-800">2. Transferencia bancaria internacional</h4>
+                            <p>Si tenés cuenta en un banco argentino, podés intentar una transferencia SWIFT a un banco paraguayo. El problema es que los costos fijos (comisión del banco emisor, banco corresponsal y banco receptor) hacen que solo sea conveniente para montos altos (arriba de 500 USD equivalentes). Además, el proceso puede tardar entre 2 y 5 días hábiles y requiere que el receptor tenga una cuenta bancaria en Paraguay.</p>
+                            <h4 class="font-semibold text-gray-800">3. Llevar efectivo personalmente</h4>
+                            <p>Para quienes viven cerca de la frontera, la opción más directa es cruzar con el dinero. Argentina permite salir con hasta 10.000 USD sin declarar (o su equivalente en otras monedas). La ventaja es que no pagás comisión alguna. La desventaja obvia es que necesitás hacer el viaje físicamente, y si el monto es grande, hay riesgos de seguridad.</p>
+                            <h4 class="font-semibold text-gray-800">4. La vía cripto: USDT como puente digital</h4>
+                            <p>Esta es la alternativa que más creció en los últimos años. El proceso es simple: comprás USDT (dólar cripto) en una billetera argentina como Lemon, Belo o Binance. Luego, le enviás esos USDT a la persona en Paraguay (basta con su dirección de wallet o una billetera cripto paraguaya). Finalmente, esa persona vende los USDT en su exchange local y recibe guaraníes.</p>
+                            <p><strong>¿Por qué conviene?</strong> Porque las comisiones de envío de USDT por redes como TRC-20 (Tron) son de apenas centavos de dólar, y el proceso tarda menos de 5 minutos. El tipo de cambio que obtenés al comprar USDT suele ser más favorable que el de Western Union, y no hay intermediarios bancarios.</p>
+                            <h4 class="font-semibold text-gray-800">Comparación rápida de costos</h4>
+                            <p>Para un envío equivalente a 100 USD:</p>
+                            <ul class="list-disc pl-5 space-y-1">
+                                <li><strong>Western Union:</strong> comisión ~5-8 USD + tipo de cambio desfavorable.</li>
+                                <li><strong>Transferencia SWIFT:</strong> ~15-30 USD en comisiones fijas (no conviene para montos bajos).</li>
+                                <li><strong>USDT vía Tron (TRC-20):</strong> comisión ~0.50 USD + spread de compra/venta en exchanges.</li>
+                            </ul>
+                            <p>Si la persona en Paraguay tiene acceso a una billetera cripto (Binance, por ejemplo, funciona en ambos países), la vía USDT es claramente la más económica y rápida. Si no tiene acceso a cripto, Western Union sigue siendo la opción más práctica para montos medianos.</p>
+                        </article>
+                    </div>
+                </div>
+
+                <!-- Artículo 3 -->
+                <div class="bg-white rounded-xl border border-gray-200 shadow-sm overflow-hidden">
+                    <button onclick="toggleAccordion(this)" class="w-full flex items-center justify-between px-5 py-4 text-left hover:bg-gray-50 transition">
+                        <span class="font-semibold text-gray-800 text-sm md:text-base pr-4">¿Qué es el Dólar Cripto y por qué suele ser la mejor opción?</span>
+                        <svg class="accordion-chevron w-5 h-5 text-gray-400 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+                    </button>
+                    <div class="accordion-content">
+                        <article class="px-5 pb-5 text-sm text-gray-700 leading-relaxed space-y-4">
+                            <p>En Argentina se habla mucho del "dólar cripto" o "dólar digital", pero muchas personas todavía no entienden bien de qué se trata. En esta guía te explicamos de forma simple qué es, cómo funciona y por qué se convirtió en una de las formas más populares de dolarizarse.</p>
+                            <h4 class="font-semibold text-gray-800">¿Qué es el USDT?</h4>
+                            <p>USDT (Tether) es una criptomoneda estable, también conocida como <em>stablecoin</em>. A diferencia de Bitcoin o Ethereum, que suben y bajan de precio constantemente, 1 USDT siempre vale aproximadamente 1 dólar estadounidense. Esto la convierte en una herramienta ideal para ahorrar en dólares sin salir de tu celular.</p>
+                            <h4 class="font-semibold text-gray-800">¿Cómo compro USDT en Argentina?</h4>
+                            <p>Comprarlo es muy fácil. Solo necesitás una billetera virtual (wallet) como <strong>Lemon Cash, Belo, Buenbit, Fiwind, Ripio</strong> o usar <strong>Binance P2P</strong>. El proceso general es:</p>
+                            <ol class="list-decimal pl-5 space-y-1">
+                                <li>Descargás la app y te registrás con tu DNI.</li>
+                                <li>Transferís pesos argentinos desde tu cuenta bancaria o Mercado Pago.</li>
+                                <li>Comprás USDT dentro de la app al precio que te muestre (es el "dólar cripto" del día).</li>
+                                <li>Listo. Ya tenés dólares digitales en tu billetera.</li>
+                            </ol>
+                            <h4 class="font-semibold text-gray-800">¿Por qué el precio varía entre apps?</h4>
+                            <p>Cada plataforma cobra una comisión diferente (spread) por la operación. Por eso, el precio de compra de 1 USDT puede ser $1.210 en una app y $1.225 en otra. La diferencia parece chica, pero si comprás 500 USDT, estás hablando de varios miles de pesos. Por eso armamos la tabla comparativa de arriba: para que puedas elegir la opción más barata del momento.</p>
+                            <h4 class="font-semibold text-gray-800">¿Es legal comprar USDT en Argentina?</h4>
+                            <p>Sí. Comprar y vender criptomonedas es completamente legal en Argentina. Las plataformas mencionadas están registradas ante la CNV (Comisión Nacional de Valores) o cumplen con las regulaciones locales de prevención de lavado de dinero. No hay límite de compra impuesto por el BCRA como sí existe para el dólar oficial.</p>
+                            <h4 class="font-semibold text-gray-800">Ventajas del dólar cripto frente al dólar blue</h4>
+                            <ul class="list-disc pl-5 space-y-1">
+                                <li><strong>Sin riesgo de billetes falsos:</strong> al ser digital, no tenés que preocuparte por la autenticidad.</li>
+                                <li><strong>Disponible 24/7:</strong> podés comprar a cualquier hora, incluso domingos y feriados.</li>
+                                <li><strong>Trazabilidad:</strong> cada operación queda registrada, lo que te da respaldo ante cualquier reclamo.</li>
+                                <li><strong>Transferible al instante:</strong> podés enviar USDT a cualquier persona del mundo en minutos y con comisiones mínimas.</li>
+                                <li><strong>Precio competitivo:</strong> en general, el dólar cripto cotiza igual o por debajo del dólar blue.</li>
+                            </ul>
+                            <h4 class="font-semibold text-gray-800">¿Tiene riesgos?</h4>
+                            <p>Como toda inversión, hay riesgos. El principal es de plataforma: si la billetera que usás quiebra o tiene problemas de seguridad, podrías perder tus fondos. Por eso es recomendable no dejar grandes cantidades en una sola app, y considerar mover tus USDT a una wallet propia (como Trust Wallet o MetaMask) si vas a mantenerlos por mucho tiempo.</p>
+                            <p>En resumen, el dólar cripto se consolidó como la forma más accesible, rápida y económica de dolarizarse en Argentina. Y con la tabla comparativa de esta página, siempre vas a saber dónde comprarlo al mejor precio.</p>
+                        </article>
+                    </div>
+                </div>
+
+                <!-- Artículo 4 -->
+                <div class="bg-white rounded-xl border border-gray-200 shadow-sm overflow-hidden">
+                    <button onclick="toggleAccordion(this)" class="w-full flex items-center justify-between px-5 py-4 text-left hover:bg-gray-50 transition">
+                        <span class="font-semibold text-gray-800 text-sm md:text-base pr-4">Dólar Blue vs. Dólar Oficial: Entendiendo la brecha cambiaria</span>
+                        <svg class="accordion-chevron w-5 h-5 text-gray-400 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+                    </button>
+                    <div class="accordion-content">
+                        <article class="px-5 pb-5 text-sm text-gray-700 leading-relaxed space-y-4">
+                            <p>En Argentina conviven múltiples tipos de cambio. Para alguien que recién se asoma al mundo cambiario, la cantidad de "dólares" puede resultar confusa: oficial, blue, MEP, CCL, tarjeta, cripto. En este artículo te explicamos los dos principales y por qué existe una diferencia (brecha) entre ellos.</p>
+                            <h4 class="font-semibold text-gray-800">¿Qué es el dólar oficial?</h4>
+                            <p>Es el tipo de cambio que fija el Banco Central de la República Argentina (BCRA). Es el que ves en los bancos y casas de cambio autorizadas. Sin embargo, desde 2019 existe el "cepo cambiario", que limita la compra de dólares oficiales a 200 USD por mes (para quienes pueden acceder). Además, al precio oficial se le suman impuestos: el impuesto PAIS (30%) y percepciones de Ganancias y Bienes Personales, lo que genera el llamado "dólar solidario" o "dólar ahorro", que termina siendo mucho más caro que la cotización base.</p>
+                            <h4 class="font-semibold text-gray-800">¿Qué es el dólar blue?</h4>
+                            <p>El dólar blue es el tipo de cambio del mercado paralelo o informal. Se compra y vende en cuevas (casas de cambio no oficiales) y entre particulares. Su precio lo fija la oferta y la demanda, sin intervención del BCRA. Históricamente, el blue cotiza por encima del oficial porque refleja la verdadera escasez de dólares en la economía.</p>
+                            <h4 class="font-semibold text-gray-800">¿Por qué existe la brecha?</h4>
+                            <p>La brecha cambiaria es la diferencia porcentual entre el dólar oficial y el blue. Surge porque el gobierno mantiene artificialmente bajo el tipo de cambio oficial para controlar la inflación, mientras que el mercado real valora al dólar más alto. Cuando la brecha es grande (por ejemplo, 50% o más), se generan distorsiones: los exportadores reciben menos pesos por sus dólares, los importadores pagan menos de lo que deberían, y se incentiva la compra en el mercado paralelo.</p>
+                            <h4 class="font-semibold text-gray-800">¿Cuál me conviene a mí?</h4>
+                            <p>Depende de para qué necesitás los dólares:</p>
+                            <ul class="list-disc pl-5 space-y-1">
+                                <li><strong>Para ahorrar:</strong> si podés acceder al cupo de 200 USD oficiales (con los impuestos incluidos), hacé los números. A veces el dólar "solidario" termina siendo más caro que el blue.</li>
+                                <li><strong>Para compras en el exterior o frontera:</strong> el blue o el cripto suelen ser mejores opciones, porque no tenés que esperar ni cumplir requisitos bancarios.</li>
+                                <li><strong>Para enviar remesas:</strong> el dólar cripto (USDT) es generalmente la opción más económica, como explicamos en el artículo anterior.</li>
+                            </ul>
+                            <h4 class="font-semibold text-gray-800">Otros tipos de dólar que existen en Argentina</h4>
+                            <p>Además del oficial y el blue, existen el <strong>dólar MEP</strong> (se compra y vende a través de bonos en la bolsa, es legal y suele estar entre el oficial y el blue), el <strong>dólar CCL</strong> (Contado con Liquidación, similar al MEP pero para sacar dólares al exterior) y el <strong>dólar tarjeta</strong> (el que se aplica cuando comprás con tarjeta de crédito en el exterior, que incluye recargos impositivos).</p>
+                            <p>Entender estas diferencias es clave para tomar buenas decisiones financieras, especialmente si vivís en la frontera y manejás múltiples monedas a diario. Usá nuestro conversor para calcular en tiempo real cuánto te cuesta cada operación.</p>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="bg-gray-800 text-gray-400 mt-12">
+        <div class="max-w-5xl mx-auto px-4 py-8">
+            <div class="flex flex-wrap justify-center gap-4 text-sm mb-6">
+                <a href="pages/privacidad.html" class="hover:text-white transition">Política de Privacidad</a>
+                <span class="text-gray-600">|</span>
+                <a href="pages/disclaimer.html" class="hover:text-white transition">Aviso Legal</a>
+                <span class="text-gray-600">|</span>
+                <a href="pages/contacto.html" class="hover:text-white transition">Contacto</a>
+                <span class="text-gray-600">|</span>
+                <a href="pages/nosotros.html" class="hover:text-white transition">Sobre Nosotros</a>
+            </div>
+            <p class="text-center text-xs text-gray-500">&copy; 2025 CambioNEA. Todos los derechos reservados. Este sitio no es una casa de cambio ni ofrece asesoramiento financiero.</p>
+        </div>
+    </footer>
+
+    <script src="js/app.js"></script>
+</body>
+</html>
